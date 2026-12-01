@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
-<body id = "body" class = "bg-secondary-subtle">
+<body id = "body">
     <div id ="heading-div" class = "container text-center text-primary-emphasis my-2 border border-primary rounded bg-primary-subtle">
         <h1 id = "heading-title" class = "display-4 text-primary my-4  ">My Interactive Blog</h1>
         <h2 id = "heading-subtitle" class = "lead text-primary-subtle ">Welcome to my blog!</h2>
@@ -19,11 +19,11 @@
     <form id="blog-form" class="container">
         <div id = "form-group-title" class="mb-3">
            <label id ="blog-title-label" for="blog-title" class="form-label bs-primary-text-emphasis my-2 ">Blog Title</label>
-        <input type = "title" class = "form-control " id="blog-title" placeholder="Enter blog title">
+        <input type = "text" class = "form-control " id="blog-title" placeholder="Enter blog title">
         </div>
         <div id = "blog-content" class="mb-3">
             <label id ="blog-content-label" for="blog-content" class="form-label bs-primary-text-emphasis my-2 ">Blog Content</label>
-            <textarea class="form-control" id="blog-content" rows="5" placeholder="Enter blog content"></textarea>
+            <textarea class="form-control" id="blog-content-text" rows="5" placeholder="Enter blog content"></textarea>
         </div>
         <div id = "form-group-submit" class="mb-3">
             <button type="submit" class="btn btn-primary">Submit Blog</button>
