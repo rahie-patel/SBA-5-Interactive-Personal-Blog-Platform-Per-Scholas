@@ -49,23 +49,31 @@ blogForm.addEventListener('submit', function(event) {
     //make sure post was created properly
     console.log(post);
 
-    //create HTML elements for post div container from Javascript
-    const postElement = document.createElement('div');
-    const postTitle = document.createElement('h3');
-    const postContent = document.createElement('p');
-
-    //add title and content to the HTML elements from post object 
-    postTitle.textContent = post.title;
-    postContent.textContent = post.content;
-
-    //append the HTML elements to the post div container
-    postElement.appendChild(postTitle);
-    postElement.appendChild(postContent);
-
-    //append the post div container to the posts container
-    postsContainer.appendChild(postElement);
+    
 
     //reset/clear blog title and blog content input forms when submitting a blog
     blogForm.reset();
+
+    //function to display posts on website 
+    function displayPost(post){
+        //create HTML elements for post div container from Javascript
+        const postElement = document.createElement('div');
+        const postTitle = document.createElement('h3');
+        const postContent = document.createElement('p');
+
+        //add title and content to the HTML elements from post object 
+        postTitle.textContent = post.title;
+        postContent.textContent = post.content;
+
+        //append the HTML elements to the post div container
+        postElement.appendChild(postTitle);
+        postElement.appendChild(postContent);
+
+        //append the post div container to the posts container
+        postsContainer.appendChild(postElement);
+    }
+
+    displayPost(post);
 });
+
 
